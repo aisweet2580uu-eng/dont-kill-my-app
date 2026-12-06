@@ -1,4 +1,4 @@
----
+adb shell /data/app/~~SDCB4X0qwSdOeRm7EWSa2A==/moe.shizuku.privileged.api--T7RJjQct7IPHiBRU24n5w==/lib/arm64/libshizuku.so---
 manufacturer: 
     - vivo
 
